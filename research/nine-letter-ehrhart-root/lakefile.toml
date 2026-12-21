@@ -1,0 +1,122 @@
+name = "snake_disk_verification"
+version = "0.1.0"
+defaultTargets = ["AlternatingSnakeBridge"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
+
+[[lean_lib]]
+name = "AlternatingSnakeBridge"
+
+[[lean_lib]]
+name = "OrderCount"
+
+[[lean_lib]]
+name = "EhrhartNumerator"
+
+[[lean_lib]]
+name = "FrozenCovers"
+
+[[lean_lib]]
+name = "SnakeLayers"
+
+[[lean_lib]]
+name = "SnakeBoard"
+
+[[lean_lib]]
+name = "SnakeLabel"
+
+[[lean_lib]]
+name = "LinearExtensions"
+
+[[lean_lib]]
+name = "DescentFibers"
+
+[[lean_lib]]
+name = "SnakeDescents"
+
+[[lean_lib]]
+name = "RookBoards"
+
+[[lean_lib]]
+name = "SnakeRookInverse"
+
+[[lean_lib]]
+name = "DescentSeries"
+
+[[lean_lib]]
+name = "SnakeRookSeries"
+
+[[lean_lib]]
+name = "SnakeRunSplit"
+
+[[lean_lib]]
+name = "SnakeBoardTransport"
+
+[[lean_lib]]
+name = "RookReflection"
+
+[[lean_lib]]
+name = "AlternatingSigns"
+
+[[lean_lib]]
+name = "Turan"
+
+[[lean_lib]]
+name = "Narayana"
+
+[[lean_lib]]
+name = "TriangleRooks"
+
+[[lean_lib]]
+name = "PartialFractions"
+
+[[lean_lib]]
+name = "HalfPlane"
+
+[[lean_lib]]
+name = "WeightedRatio"
+
+[[lean_lib]]
+name = "MatrixTransfer"
+
+[[lean_lib]]
+name = "RootStep"
+
+[[lean_lib]]
+name = "RecursionMatrix"
+
+[[lean_lib]]
+name = "SnakeNarayana"
+
+[[lean_lib]]
+name = "SnakeRunNarayana"
+
+[[lean_lib]]
+name = "SnakeRecurrence"
+
+[[lean_lib]]
+name = "SnakeWordPolynomial"
+
+[[lean_lib]]
+name = "AlternatingSnakeNumerator"
+
+[[lean_lib]]
+name = "SchurClosedDisk"
+
+[[lean_lib]]
+name = "SnakeDiskCertificate"
+
+[[lean_lib]]
+name = "Target53"
+
+[[lean_lib]]
+name = "LadderCount"
+
+[[lean_lib]]
+name = "SurjectiveLabels"
+
+[[lean_lib]]
+name = "LadderFrozenBridge"
